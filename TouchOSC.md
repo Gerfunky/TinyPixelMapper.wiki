@@ -5,4 +5,4 @@ You dont need to configure any Midi Bridge or CoreMIDI.
 The TouchOSC files are located in the folder data/TouchOSC there is a version for an IPad and Iphone 6 at the moment. 
 Very important is to fetch the data from the device. If you press Refresh ( * symbol) you pull the data from the device. If you see a lot of 255's in the boxes look for the Star symbol * to fetch the data. 
 
-
+In the upper right corner of the display there is a green and red LED. Green = sending data , You pushed a button! Red = receiving data.
