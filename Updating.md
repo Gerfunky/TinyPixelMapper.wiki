@@ -1,4 +1,3 @@
-#Updating
 If the unit is running already and has the formatted and populated File system (SPIFFS) it is possible to update the unit over HTTP or Arduino OTA.
 
 ## Arduino OTA 
