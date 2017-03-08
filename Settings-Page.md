@@ -58,6 +58,7 @@ Select with Led to use WS2812b or APA102.
 
 ##Brightness settings
 **Max Brightness** Limit the max bithness to a value from 0-255
+
 **Startup Brightness** What to set the master to at boot.
 
 
@@ -66,6 +67,7 @@ Select with Led to use WS2812b or APA102.
 **Enable Artnet** switches Artnet mode on (no reboot) or off ( reboots).
 
 **Start-Universe** What univese to start at (maybe offset by 1 in some application we start here at universe 0)
+
 **NR. Universes** How many universes 1-4.
  
 
