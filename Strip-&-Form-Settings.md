@@ -23,9 +23,9 @@ If you press the Start_Led field (the one with the number in it) it will automat
 
 **Juggle/Saw Speed :**  Speed of the first Dot in BPM each other dots is 1 bpm faster 
 
-**Nr Dots : ** How many Juggle/Saw Dots.
+**Nr Dots :** How many Juggle/Saw Dots.
 
-**Rotate : ** Not used at the moment.
+**Rotate :** Not used at the moment.
 
 ## Buttons
 
@@ -33,8 +33,8 @@ If you press the Start_Led field (the one with the number in it) it will automat
 
 **Refresh * (Start-Led) :** Refresh the settings pull them from the device.
 
-**Enable Editing : ** Enables **Editing for Start-Led & Nr-Leds ** all other settings can be edited allways.
+**Enable Editing :** Enables **Editing for Start-Led & Nr-Leds ** all other settings can be edited allways.
 
-**Multipl. : ** How much to add to a value 1, 10 or 100. 
+**Multipl. :** How much to add to a value 1, 10 or 100. 
 
 TODO more here!!! 
