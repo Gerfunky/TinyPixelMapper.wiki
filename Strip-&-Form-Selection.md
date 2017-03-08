@@ -13,13 +13,13 @@ Dont forget to pull the info with a refresh (STRIP *).
 
 ## Strip & From Selections
 
-**FFT-Scroll : ** Put a Color dot into the first Led based on the FFT(Audio) info and scroll it down by one each fft frame. Speed is controlled by  Master:FFT-FPS slider.
+**FFT-Scroll :** Put a Color dot into the first Led based on the FFT(Audio) info and scroll it down by one each fft frame. Speed is controlled by  Master:FFT-FPS slider.
 
-**Mirror-Out : ** Mirror the Strip/Form in the center
+**Mirror-Out :** Mirror the Strip/Form in the center
 
-**Strip : ** Put the Pallete onto the Strip
+**Strip :** Put the Pallete onto the Strip
 
-**Reversed : ** change Diretrion of the scoll to go the other way
+**Reversed :** change Diretrion of the scoll to go the other way
 
 **Pallete :** Blank: Pallete 0 , Selected : Pallete 1. You can choose where to get the color information from Pallete 0 or 1
 
@@ -27,33 +27,33 @@ Dont forget to pull the info with a refresh (STRIP *).
 
 **One Color: ** Make the whole Strip/Form show the same color as the first led.
 
-**Fire : ** Put on a fire animation. **Load the correct Pallete!!* to make it look good or funky.
+**Fire :** Put on a fire animation. **Load the correct Pallete!!* to make it look good or funky.
 
 
 ## Form Selctions
 
-**Fade : ** Enable fading and fade down by the amount selected in the fader.
+**Fade :** Enable fading and fade down by the amount selected in the fader.
 
 **RB-Glitter :** Add Rainbow glitter
 
-**Glitter : ** Add White Glitter
+**Glitter :** Add White Glitter
 
-**Audio Dot : ** Add a running aduio dot that changes color based on the FFT information
+**Audio Dot :** Add a running aduio dot that changes color based on the FFT information
 
-**Juggle Dot : ** **Disabled at the moment bug** Add a Dot that does a Sine wave from one end to the other
+**Juggle Dot :** **Disabled at the moment bug** Add a Dot that does a Sine wave from one end to the other
 
-**Saw Dot: ** Add dots that do a ramp from one side to the other
+**Saw Dot:** Add dots that do a ramp from one side to the other
 
 ## Form Sliders
 
 **Glitter :** Amout of glitter 0 to 255
 
-**Fade : ** Fade Form Dowm by amount on each frame.
+**Fade :** Fade Form Dowm by amount on each frame.
 
 
 ## Buttons
 
-**Refresh*(Strip) : ** Pull the lates information from the device
+**Refresh*(Strip) :** Pull the lates information from the device
 
 **Refresh*(Form) :** Pull the lates information from the device
 
