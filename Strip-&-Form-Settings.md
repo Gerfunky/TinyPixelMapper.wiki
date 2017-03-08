@@ -13,9 +13,9 @@ If you press the Start_Led field (the one with the number in it) it will automat
 
 **Nr-Leds :** Total Number of leds in this Strip/Part
 
-**Add-Frame :** How much to jump in the pallete on the first Led on each frame
+**Add-Frame :** How much to jump in the pallete on the first Led on each frame: **How fast the Pallete Moves**
 
-**Add-Led :** How much to jump in the pallete when going from one led to the next in the same frame.
+**Add-Led :** How much to jump in the pallete when going from one led to the next in the same frame. ** How long the pallete is** 0 is a very long pallete 16 = only 256 colors.
 
 **Start-Index :** When booting, loding a config or Reseting the index, where should this Strip/Form start in the Pallete.
 
