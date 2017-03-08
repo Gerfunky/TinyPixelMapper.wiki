@@ -25,7 +25,7 @@ Dont forget to pull the info with a refresh (STRIP *).
 
 **Blend :** Select to do a fade between the colors or no fading.
 
-**One Color: ** Make the whole Strip/Form show the same color as the first led.
+**One Color:** Make the whole Strip/Form show the same color as the first led.
 
 **Fire :** Put on a fire animation. **Load the correct Pallete!!* to make it look good or funky.
 
