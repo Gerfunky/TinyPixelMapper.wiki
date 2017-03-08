@@ -1,3 +1,8 @@
 Welcome to the TinyPixelMapper wiki!
 
 This wiki will be updated soon.
+
+
+## Changes
+
+03.2017 Changed the Pallete to go from 0 4095 instead of 0 to 255. Old configs will not look the same since they will all be streched out. But now the slow animations look realy smooth snce you controll the speed with ADD-frame and the length with ADD-led. setting it to 16 & 16 makes it work like the old way if it was set to 1&1.
