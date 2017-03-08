@@ -34,9 +34,9 @@ Dont forget to pull the info with a refresh (STRIP *).
 
 **Fade :** Enable fading and fade down by the amount selected in the fader.
 
-**RB-Glitter :** Add Rainbow glitter
+**RB-Glitter :** Add Rainbow glitter amout based on slider below
 
-**Glitter :** Add White Glitter
+**Glitter :** Add White Glitter amout based on slider below
 
 **Audio Dot :** Add a running aduio dot that changes color based on the FFT information
 
