@@ -2,7 +2,7 @@
 
 Here you can configure the Palletes or load a preconfigured one.
 
-A pallete has 256 index points/Colors (0 to 255). You can configure 16 colors in each pallete. Depending how "blend" is set it will either fade between the colors or hard mix between the colors.
+A pallete has 4096 index points/Colors (0 to 4095). You can configure 16 colors in each pallete. Depending how "blend" is set it will either fade between the colors or hard mix between the colors.
 
 Each Strip/Form has settings that effect how the pallete is displayed. 
 
