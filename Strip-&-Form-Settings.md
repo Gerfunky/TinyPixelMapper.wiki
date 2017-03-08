@@ -8,7 +8,7 @@
 Here you can configure the Strip/Form Settings! don't forget to enable editing (Start LED, NR LEDS) and pull the info with a refresh (STRIP *).
 If you press the Start_Led field (the one with the number in it) it will automatically be calculated.
 
-## Settings:
+## Settings: Strips & Forms
 **Start-Led :** This defines the first Led in a Strip/Part. The first led is led 0. Pressing the number auto calculates it based on the previus strip/Part.
 
 **Nr-Leds :** Total Number of leds in this Strip/Part
@@ -19,16 +19,22 @@ If you press the Start_Led field (the one with the number in it) it will automat
 
 **Start-Index :** When booting, loding a config or Reseting the index, where should this Strip/Form start in the Pallete.
 
+## Settings: Forms only
 
+**Juggle/Saw Speed :**  Speed of the first Dot in BPM each other dots is 1 bpm faster 
+
+**Nr Dots : ** How many Juggle/Saw Dots.
+
+**Rotate : ** Not used at the moment.
 
 ## Buttons
 
-** Reset (Start Index) ** : Resets the Index to the value set in **Start-Index** for all Strips/Forms
+**Reset (Start Index) :** Resets the Index to the value set in **Start-Index** for all Strips/Forms
 
-** Refresh * (Start-Led) :** Refresh the settings pull them from the device.
+**Refresh * (Start-Led) :** Refresh the settings pull them from the device.
 
-** Enable Editing : ** Enables **Editing for Start-Led & Nr-Leds ** all other settings can be edited allways.
+**Enable Editing : ** Enables **Editing for Start-Led & Nr-Leds ** all other settings can be edited allways.
 
-** Multipl. : ** How much to add to a value 1, 10 or 100. 
+**Multipl. : ** How much to add to a value 1, 10 or 100. 
 
 TODO more here!!! 
