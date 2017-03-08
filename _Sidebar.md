@@ -8,4 +8,4 @@
  * [Palletes](https://github.com/Gerfunky/TinyPixelMapper/wiki/Pallete-Page)
  * [FFT](https://github.com/Gerfunky/TinyPixelMapper/wiki/FFT-Page)
 * [Updating](https://github.com/Gerfunky/TinyPixelMapper/wiki/Updating)
- 
+* [HTML settings editor](https://github.com/Gerfunky/TinyPixelMapper/wiki/HTML-Settings-Editor) 
