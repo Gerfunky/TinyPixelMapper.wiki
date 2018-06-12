@@ -3,5 +3,13 @@ If the unit is running already and has the formatted and populated File system (
 ## Arduino OTA 
 If your Arduino is setup correctly that you can compile and upload the Firmware the unit will show up in the Ports section of Arduino.
 
-## HTTP update
-Another way is to upload the binary directly to a unit if the http server is enabled. Goto http://IP-ADDRESS/update select the binary and upload it. 
+## Update over commandline!
+%userprofile%\documents\Arduino\hardware\espressif\esp32\tools\espota.exe -i IP-OF-ESP32 -p 8266 --auth= -f PATH-TO-BIN/NAME-of-BIN.bin 
+
+
+## HTTP update **** NOT WORKING ON ESP32!  @ the moment use command line!***
+Another way is to upload the binary directly to a unit if the http server is enabled. Goto http://IP-ADDRESS/update select the binary and upload it.
+
+
+
+ 
