@@ -5,8 +5,8 @@ If your Arduino is setup correctly that you can compile and upload the Firmware 
 
 ## Update over commandline!
 install arduino 1.8+  
-Follow installation instructions on https://github.com/espressif/arduino-esp32 
-enter the command below:
+Follow installation instructions on https://github.com/espressif/arduino-esp32   
+enter the command below:  
 `%userprofile%\documents\Arduino\hardware\espressif\esp32\tools\espota.exe -i IP-OF-ESP32 -p 8266 --auth= -f PATH-TO-BIN/NAME-of-BIN.bin`
 
 
