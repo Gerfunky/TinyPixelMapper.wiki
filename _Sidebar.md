@@ -1,4 +1,6 @@
 * [Home](https://github.com/Gerfunky/TinyPixelMapper/wiki)
+* [Hardware](https://github.com/Gerfunky/TinyPixelMapper/hardware)
+  * [v0.1](https://github.com/Gerfunky/TinyPixelMapper/hardware---v0.1)
 * [Open Stage Control](https://github.com/Gerfunky/TinyPixelMapper/wiki/Open-Stage-Control)
 * MASTER
   * [Play](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Play) 
