@@ -1,6 +1,11 @@
 [[img2/03-Master-Config-Led.jpg]]
 
+***
+
+Any changes on this page require a **SAVE** and **REBOOT** for them to take effect.
+
 # Data Mode
+
 ## Led Mode **MIRROR**
 In Mirror mode all lines start at led 0 and output the same pattern.
 
@@ -31,6 +36,7 @@ More Led types will be added since FastLed supports a lot more.
 
 ## APA102 DATARATE
 Select how fast to send  data to the APA102 or compatible, if you have bad connections or long lines this can help to get the glich out. But slows down the transmission so the max number of LEDs you can connect gets reduced.
+(reboot required)
 
 ## Max Brightness 
 Here you can limit the MAX output for all lines. This will scale down the Max, not gate it. 
