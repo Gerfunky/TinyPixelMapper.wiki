@@ -5,6 +5,11 @@ The MSGEQ7 is used to get the FFT bins.
 
 A ... is used to Push the Data signal to 5V 
 
+# Power
+You can backpower the TPM. That means if you connect your leds at the start to 5V and GND it will pull the power from that connection, and you dont need to connect 5V over USB.
+**Do not use USB POWER for many LEDS** powering leds and the TPM from the USB is not a good idea since it will draw to much trough the TPM, 
+
+**Only 5V LEDs** are supported at the moment.
 
 # Default Pinout
 | Pin |Function |
