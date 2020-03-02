@@ -22,6 +22,7 @@
   * [Palette](https://github.com/Gerfunky/TinyPixelMapper/wiki/Palette) 
   * [Audio](https://github.com/Gerfunky/TinyPixelMapper/wiki/Audio) 
     * [Color Result](https://github.com/Gerfunky/TinyPixelMapper/wiki/Audio--Color---Result) 
+    * [FX BINS](https://github.com/Gerfunky/TinyPixelMapper/wiki/Audio--FX---BINS) 
 
 * [Updating](https://github.com/Gerfunky/TinyPixelMapper/wiki/Updating)
 * [HTML settings editor](https://github.com/Gerfunky/TinyPixelMapper/wiki/HTML-Settings-Editor) 
