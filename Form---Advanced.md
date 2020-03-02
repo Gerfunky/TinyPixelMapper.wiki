@@ -31,7 +31,6 @@ Select howto Mix this form into the Output.
 
 more on the way.
 
-
 ## Trigger Bin
 What FFT FX bin to trigger from. If the Bin returns anything higher than 0 it will enable the output.
 
