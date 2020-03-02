@@ -2,7 +2,7 @@
 
 # Mix Settings
 ## Pulse
-All Leds flash the same as the fits led in the Line
+All Leds flash the same as the first led in the Line
 
 ## Mirror
 Mirror the form 
