@@ -5,6 +5,8 @@ This wiki will be updated even more soon.
 
 ## Changes
 
+03.2020  Updated the Wiki to the new Open Stage Control interface.
+
 08.2018 New Interface with [Open Stage Control](https://github.com/jean-emmanuel/open-stage-control)
 Documentation not up to date the old TouchOSC interface will not work with the newest version alot of new features are missing. The interface file is in the extras/OpenStageControll folder.
 
