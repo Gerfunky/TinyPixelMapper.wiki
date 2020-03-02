@@ -11,7 +11,7 @@ The configuration files for device configuration is stored in the folder conf/
 
 **conf/0.device.txt** is the configuration for **LED Type** **Max/Start Bri** and the switches from the settings page ( HTTP, debug FFT...)
 
-**conf/artnet.txt" is the artnet config
+**conf/artnet.txt** is the artnet config
 
 **conf/NUMBER.playConf.txt** are the saves 0-15 on the master page
 
