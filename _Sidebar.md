@@ -4,8 +4,8 @@
     * [Play](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Play) 
     * [Wifi](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---Wifi) 
     * [Leds](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---LED) 
-    * [Artnet](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---Wifi) 
-    * [MQTT](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---Wifi) 
+    * [Artnet](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---Artnet) 
+    * [MQTT](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---MQTT) 
 
 
 * [Updating](https://github.com/Gerfunky/TinyPixelMapper/wiki/Updating)
