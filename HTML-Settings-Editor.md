@@ -9,7 +9,7 @@ The configuration files for device configuration is stored in the folder conf/
 
 **conf/wifi.txt** is the Wifi Network configuration. You can set things like the Hostname/APname, IP, SSID, ntp server.
 
-**conf/device.txt** is the configuration for **LED Type** **Max/Start Bri** and the switches from the settings page ( HTTP, debug FFT...)
+**conf/0.device.txt** is the configuration for **LED Type** **Max/Start Bri** and the switches from the settings page ( HTTP, debug FFT...)
 
 **conf/artnet.txt" is the artnet config
 
