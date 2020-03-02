@@ -7,7 +7,7 @@ A pallete has 4096 index points/Colors (0 to 4095). You can configure 16 colors 
 ## Edit Palette Nr
 Here  you can choose with of the 16 Custom Palettes you want to edit
 
-##Load in Palette 
+## Load in Palette 
 Here you can copy a pallete into the selected **Edit Paletee NR** So you can modify it.
 There are some preconfigured ones like Rainbow.
 
