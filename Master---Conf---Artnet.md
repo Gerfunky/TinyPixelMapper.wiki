@@ -10,7 +10,7 @@ Select the Start Universe, In TPM the first universe is a binary 0 and not 1 lik
 How many universes (1 Universe  = 170 LEDS) 
 max is 4
 
-#Artnet Send
+# Artnet Send
 If enabled the tPM will not output any thing on its datalines. But it will output up to 16 universes of ARTNET data.
 
 You can configure up to 8 Arnet slaves to recive the data. It works linke **Line Mode** from the Led setup but in jumps of 170 Leds (1 universe) 
