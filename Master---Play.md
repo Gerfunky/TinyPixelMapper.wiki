@@ -8,7 +8,7 @@ The system dos not send out data without requesting it.  To get the newest infor
 # TMP ADDRESS: PORT(800)
 Enter the IP address of the TinyPixelMapper you want to connect to  followed by :8000   (172.16.222.21:8000)
 
-You can open the Editor and change the default value of this field so that you don't need to change it every time.
+You can open the Editor (top right) and change the default value of this field so that you don't need to change it every time.
 
 ## Free Heam /MEM 
 This shows the ammount of memmory left.
