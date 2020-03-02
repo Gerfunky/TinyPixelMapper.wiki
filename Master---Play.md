@@ -22,7 +22,7 @@ Here you can configure how much of the 3 Primary colors you want to allow.
 This is the Master Brightness. It can be automated by Audio data.
 
 ## Speed/FPS 
-This selects the Number of Frames Pers Second(FPS). below the slider it will show the actual FPS. IF there are to many leds on a line that the output takes to long it will slow down the system. Same if there are to many layers to calculate it can slow down the system. please note to press **REFRESH** to get the newest information.
+This selects the Number of Frames Pers Second(FPS). below the slider it will show the actual FPS. IF there are to many leds on a line that the output takes to long it will slow down the system. Same if there are to many layers to calculate it can slow down the system. please note to press **REFRESH** to get the newest information. It can be automated by Audio data.
 
 # LOAD/SAVE
 Here you can load/save your settings.
