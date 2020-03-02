@@ -1,16 +1,25 @@
 * [Home](https://github.com/Gerfunky/TinyPixelMapper/wiki)
 * [Open Stage Control](https://github.com/Gerfunky/TinyPixelMapper/wiki/Open-Stage-Control)
-  * MASTER
-    * [Play](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Play) 
-    * [Wifi](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---Wifi) 
-    * [Leds](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---LED) 
-    * [Artnet](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---Artnet) 
-    * [MQTT](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---MQTT) 
-  * Forms
-    * [Play](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Play) 
-    * [Level](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Level) 
-    * Advanced
-      * [Pallete](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Palette) 
+* MASTER
+  * [Play](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Play) 
+  * [Wifi](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---Wifi) 
+  * [Leds](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---LED) 
+  * [Artnet](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---Artnet) 
+  * [MQTT](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---MQTT) 
+* Forms
+  * [Play](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Play) 
+  * [Level](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Level) 
+  * Advanced
+    * [Pallete](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Palette) 
+    * [FFT](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---FFT) 
+    * [Fire](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Fire) 
+    * [Shimmer](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Shimmer) 
+    * [FX01](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---FX01) 
+      * [Dots](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---FX01---Dots) 
+      * [Glitter](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---FX01---Glitter) 
+  * [Palette](https://github.com/Gerfunky/TinyPixelMapper/wiki/Palette) 
+  * [Audio](https://github.com/Gerfunky/TinyPixelMapper/wiki/Audio) 
+    * [Color Result](https://github.com/Gerfunky/TinyPixelMapper/wiki/Audio--Color---Result) 
 
 * [Updating](https://github.com/Gerfunky/TinyPixelMapper/wiki/Updating)
 * [HTML settings editor](https://github.com/Gerfunky/TinyPixelMapper/wiki/HTML-Settings-Editor) 
