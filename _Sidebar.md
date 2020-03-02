@@ -6,7 +6,11 @@
     * [Leds](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---LED) 
     * [Artnet](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---Artnet) 
     * [MQTT](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---MQTT) 
-
+  * Forms
+    * [Play](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Play) 
+    * [Level](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Level) 
+    * Advanced
+      * [Pallete](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Palette) 
 
 * [Updating](https://github.com/Gerfunky/TinyPixelMapper/wiki/Updating)
 * [HTML settings editor](https://github.com/Gerfunky/TinyPixelMapper/wiki/HTML-Settings-Editor) 
