@@ -1,6 +1,5 @@
-[[img2/20-adv-gen1.jpg]]
-
 # Mix Settings
+[[img2/20-adv-gen1.jpg]]
 ## Pulse
 All Leds flash the same as the first led in the Line
 
@@ -35,10 +34,8 @@ more on the way.
 What FFT FX bin to trigger from. If the Bin returns anything higher than 0 it will enable the output.
 
 ***
-
-[[img2/21-adv-lvl.jpg]]
-
 # Level
+[[img2/21-adv-lvl.jpg]]
 How much to mix into the output
 
 ## Level DropDown
