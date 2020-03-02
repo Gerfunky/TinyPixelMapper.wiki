@@ -1,6 +1,12 @@
 * [Home](https://github.com/Gerfunky/TinyPixelMapper/wiki)
 * [Open Stage Control](https://github.com/Gerfunky/TinyPixelMapper/wiki/Open-Stage-Control)
   * [Master Play](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Play) 
+  * [Master Conf Wifi](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---Wifi) 
+  * [Master Conf Leds](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---Wifi) 
+  * [Master Conf Artnet](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---Wifi) 
+  * [Master Conf MQTT](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---Wifi) 
+
+
 * [Updating](https://github.com/Gerfunky/TinyPixelMapper/wiki/Updating)
 * [HTML settings editor](https://github.com/Gerfunky/TinyPixelMapper/wiki/HTML-Settings-Editor) 
 * [TouchOSC- OLD Interface](https://github.com/Gerfunky/TinyPixelMapper/wiki/TouchOSC)
