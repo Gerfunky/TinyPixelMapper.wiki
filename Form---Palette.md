@@ -28,7 +28,7 @@ What Palette to use for the Form
 # Reset Index
 when changing Speed or compression while the system is running the output will not be alligned correctly therfore press reset index to see what it looks like when starting again. 
 
-**Pulse,Mirror,Reversed,Mix,Trigger,Level** goto [Forms](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Forms) and [Advanced](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Advanced)
+**Pulse,Mirror,Reversed,Mix,Trigger,Level** goto [Advanced](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Advanced)
 
 
 
