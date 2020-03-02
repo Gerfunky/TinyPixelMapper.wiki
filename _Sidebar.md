@@ -9,7 +9,7 @@
 * Forms
   * [Play](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Play) 
   * [Level](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Level) 
-  * Advanced
+  * [Advanced](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Advanced)
     * [Pallete](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Palette) 
     * [FFT](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---FFT) 
     * [Fire](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Fire) 
