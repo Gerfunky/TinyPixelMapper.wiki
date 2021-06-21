@@ -1,0 +1,13 @@
+# The Junction
+241 Leds faceing to the front. 84 to the Side.
+![The Junction Front Off](https://raw.githubusercontent.com/wiki/Gerfunky/TinyPixelMapper/ufl/No2._The_Junction.front.jpg)
+
+# Mapping
+Start is in the center.
+1-8-12-16-24-32-40-48-60-84
+Total = 324 LEDs
+
+# Gallery
+![The Junction Front closeup On](https://raw.githubusercontent.com/wiki/Gerfunky/TinyPixelMapper/ufl/Junction_closeup.jpg)
+![The Junction Front closeup Off](https://raw.githubusercontent.com/wiki/Gerfunky/TinyPixelMapper/ufl/Junction_closeup_off.jpg)
+![The Junction Front On](https://raw.githubusercontent.com/wiki/Gerfunky/TinyPixelMapper/ufl/junction-fron-on1.jpg)
