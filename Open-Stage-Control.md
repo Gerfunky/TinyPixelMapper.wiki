@@ -7,5 +7,5 @@ Goto [Open Stage control](https://github.com/jean-emmanuel/open-stage-control/re
 # Setup.
 After Startup make sure to configure the **OSC-PORT 9000**
 Press **SAVE** and then **START**
-Select the [TinyPixelMapper-OpenStageControl-v.alpha.json](https://github.com/Gerfunky/TinyPixelMapper/tree/master/data/OpenStageControl)
+Select the [oTPM-rework.json](https://github.com/Gerfunky/TinyPixelMapper/blob/master/extras/OpenStageControl/)
 
