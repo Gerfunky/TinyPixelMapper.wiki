@@ -1,9 +1,9 @@
-The TinyPixelMapper has gone through quite some version from the ESP8266 up to the ESP32 where it is now.
+The TinyPixelMapper has gone through quite some version from the ATTINY to ESP8266 up to the ESP32 where it is now.
 The Software is now to big to fit into a ESP8266 and the main problem with the old chip was that the analog input is only 1v therefore the audio input was not acceptable and i did a version with a teensy to collect the data from the MSGEQ7.
 
 The MSGEQ7 is used to get the FFT bins.
 
-A ... is used to Push the Data signal to 5V 
+A SN74AHCT125 is used to Push the Data signal to 5V 
 
 # Power
 You can backpower the TPM. That means if you connect your leds at the start to 5V and GND it will pull the power from that connection, and you dont need to connect 5V over USB.
@@ -11,7 +11,7 @@ You can backpower the TPM. That means if you connect your leds at the start to 5
 
 **Only 5V LEDs** are supported at the moment.
 
-# Default Pinout
+## Default Pinout Adafruit Huzzah feather32 
 | Pin |Function |
 |--|--|
 | 4 | Button | 
