@@ -13,7 +13,7 @@ You can open the Editor (top right) and change the default value of this field s
 ## Free Heam /MEM 
 This shows the ammount of memmory left.
 
-# Layer Order
+# Layer Order [[img3/TAB-Master-play-Layer_Order.jpg]]
 This selects in what order to play the different layers starting from the top moving down.
 
 # Levels
