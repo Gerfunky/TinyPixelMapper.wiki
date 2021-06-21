@@ -19,7 +19,7 @@ You can open the Editor (top right) and change the default value of this field s
 This selects in what order to play the different layers starting from the top moving down. You need to add the correct layer or it will not output anything!
 There are 4 Save Layers (Alpha, Beta, Gamma, Omega), This means you can build a MIX of layers and then save it to an Array. You can then Load the Array at a lower position and decide how you want to mix it onto the LED output. For example a mix of different Black/White Paletts to subtract from an FFT data. 
 
-##ADV Layer Config Tab
+## ADV Layer Config Tab
 
 Here you can limit the Save layers to certain regions of the LED array. This speeds up processing. Only the Selected Leds will be Blacked out after the Save to Layer. 
 
