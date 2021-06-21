@@ -57,3 +57,6 @@ Here you can clear/delete unwanted configs. You can also see the used and left o
 
 # Freeze Display Button
 This button freezes the display no data is sent out to the leds. In the background the Tinypixelmapper is still calculating everything and moving forward in the animation! We use this for taking pictures.
+
+# Clock time
+At the moment its only possible to set the time over NTP. Here you can check what the Tinypixelmapper has set as the current time. Usefull when using checking the Clock FX.  These fields will be used to set the clock manually in the future.
