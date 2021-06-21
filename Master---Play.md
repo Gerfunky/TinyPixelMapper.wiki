@@ -1,4 +1,4 @@
-[[img2/01-Master-Play.jpg]]
+[[img3/TAB-Master-play.jpg]]
 
 # Important
 The system dos not send out data without requesting it.  To get the newest information on a page you need to press the **REFRESH** Button 
