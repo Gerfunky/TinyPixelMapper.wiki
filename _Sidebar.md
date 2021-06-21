@@ -1,6 +1,10 @@
 * [Home](https://github.com/Gerfunky/TinyPixelMapper/wiki)
 * [Hardware](https://github.com/Gerfunky/TinyPixelMapper/wiki/hardware)
-  * [v0.1](https://github.com/Gerfunky/TinyPixelMapper/wiki/hardware---v0.1)
+  * PCB
+    * [v0.1](https://github.com/Gerfunky/TinyPixelMapper/wiki/hardware---v0.1)
+  * LAMPS
+    * [The Projector](https://github.com/Gerfunky/TinyPixelMapper/wiki/The-Projector-Lamp)
+    * [The Junction](https://github.com/Gerfunky/TinyPixelMapper/wiki/The-Projector-Lamp)
 * [Open Stage Control](https://github.com/Gerfunky/TinyPixelMapper/wiki/Open-Stage-Control)
 * MASTER
   * [Play](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Play) 
