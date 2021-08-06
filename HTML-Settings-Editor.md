@@ -3,6 +3,10 @@
 You can reach the editor by opening a browser to http://IP.of.device/edit.
 Since it needs to load a javascript ACE editor it can take some time. be Patient. 
 
+You can Upload config files over curl or the Editor make sure to put them in the conf folder!
+
+`curl -F "file=@0.playConf.txt;filename=conf/0.playConf.txt"  "http://172.16.222.23/edit"`
+
 
 ## Configuration files
 The configuration files for device configuration is stored in the folder conf/
