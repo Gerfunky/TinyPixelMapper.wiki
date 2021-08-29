@@ -50,6 +50,9 @@ Select howto Mix this form into the previus layers.
 What FFT FX bin to trigger from. If the Bin returns anything higher than 0 it will enable the output.  The Form must have RUN selected but will only display if the BIN triggers.
 
 ***
+# Master Level
+The Big Slider on the left labeld MASTER LVL. goes over all Forms in that Layer. 
+
 # Level
 [[img2/21-adv-lvl.jpg]]
 How much to mix into the output
