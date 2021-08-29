@@ -8,8 +8,9 @@ When loading a config dont forget to Refresh on the TABs in the system or you wo
 
 # TMP ADDRESS: PORT(800)
 Enter the IP address of the TinyPixelMapper you want to connect to  followed by :8000   (172.16.222.21:8000)
+This an frezze the Program for some time since it need to change the Taget on a lot of objects.
 
-You can open the Editor (top right) and change the default value of this field so that you don't need to change it every time.
+You can open the Editor (top right) and change the default value of this field so that you don't need to change it every time. 
 
 
 # Layers
