@@ -1,7 +1,7 @@
 # Mix Settings
 [[img2/20-adv-gen1.jpg]]
 ## Pulse
-All Leds flash the same as the first led in the Line
+All Leds do the same as thing the first led in the Line.
 
 ## Mirror
 Mirror the form 
@@ -14,24 +14,37 @@ Select howto Mix this form into the Output.
 * Modes: 
   * ADD 
   * SUBTRACT 
+  * MULTIPLY
   * MASK
+  * AVARAGE
+  * DIFF
+  * HARD MIX
+  * Overlay
+  * Screen
+  * Glow
+  * Exclusion
+  * Negation
+  * Phönix
+  * Reflect
+  * Darken
+  * Lighten
+  * Linear Burn
+  * Color Burn
+  * Linear Dodge
+  * Color Dodge
+  * Hard Light
+  * Vivid Light
+  * Pin Light
+  * Linear Light
+  * Soft Light
   * OR
   * XOR
   * AND 
-  * DIFF
-  * HARD
-  * MULTIPLY
-  * HL HardLight 
-  * OVERLAY
-  * TADA (self made experimnet) 
-  * DARKEN
-  * LIGHTEN 
-  * LINEAR BURN
+  * Replace (do not mix just Replace, good for checking)
 
-more on the way.
 
 ## Trigger Bin
-What FFT FX bin to trigger from. If the Bin returns anything higher than 0 it will enable the output.
+What FFT FX bin to trigger from. If the Bin returns anything higher than 0 it will enable the output.  The Form must have RUN selected but will only display if the BIN triggers.
 
 ***
 # Level
