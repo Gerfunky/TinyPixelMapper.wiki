@@ -1,6 +1,9 @@
 Here are all the Settings that can be found on multiple FX.
 
 
+# RUN
+This switches the FX on for the form in a specific layer. Make shure the layer is selected on the Master Page.
+
 # Mix Settings
 [[img2/20-adv-gen1.jpg]]
 ## Pulse
