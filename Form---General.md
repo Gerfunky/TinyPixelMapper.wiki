@@ -1,3 +1,6 @@
+Here are all the Settings that can be found on multiple FX.
+
+
 # Mix Settings
 [[img2/20-adv-gen1.jpg]]
 ## Pulse
