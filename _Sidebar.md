@@ -13,7 +13,7 @@
   * [Artnet](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---Artnet) 
   * [MQTT](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---MQTT) 
 * [Forms](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Forms) 
-  * [Advanced](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Advanced)
+  * [General](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Advanced)
   * [Pallete](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Palette) 
   * [FFT](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---FFT) 
   * [Fire](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Fire) 
