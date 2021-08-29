@@ -10,7 +10,7 @@ Mirror the form
 Reverse Direction
 
 ## Mix
-Select howto Mix this form into the Output.
+Select howto Mix this form into the previus layers.
 * Modes: 
   * ADD 
   * SUBTRACT 
