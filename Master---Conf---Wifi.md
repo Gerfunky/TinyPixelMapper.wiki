@@ -43,5 +43,5 @@ DHCP = get the IP from the DHCP server
 Enter the Correct IP, Subnet Mast, Default Gateway and DNS server (optional for NTP)
 
 ## NTP FQDN
-When debuging its nice to have the right time in the messages therefore i added a NTP client to get the correct time.
+Set your NTP server so that the Clock effect has the right time.
 

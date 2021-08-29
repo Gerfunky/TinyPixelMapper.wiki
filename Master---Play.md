@@ -60,4 +60,4 @@ Here you can clear/delete unwanted configs. You can also see the used and left o
 This button freezes the display no data is sent out to the leds. In the background the Tinypixelmapper is still calculating everything and moving forward in the animation! We use this for taking pictures.
 
 # Clock time
-At the moment its only possible to set the time over NTP. Here you can check what the Tinypixelmapper has set as the current time. Usefull when using checking the Clock FX.  These fields will be used to set the clock manually in the future.
+Here you can check what the Tinypixelmapper has set as the current time. Usefull when using checking the Clock FX. You can set the Time over these fields for example if you are using Access Point mode where there is no connection to the internet so we cant use NTP in this case. 
