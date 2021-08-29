@@ -10,4 +10,4 @@ If we extend by 1. Each color in the history will fill 2 leds.
 ## Offset 
 move the first led back in time :) We basically shift the first led down the FFT history. Can be used for allignement of output.
 
-**Pulse,Mirror,Reversed,Mix,Trigger,Level** goto [Advanced](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Advanced)
+**Pulse,Mirror,Reversed,Mix,Trigger, Level, Run** goto [General](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---General)
