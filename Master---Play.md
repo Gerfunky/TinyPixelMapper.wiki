@@ -34,7 +34,7 @@ This is the Master Brightness. It can be automated by Audio data. Audio data wil
 ## Speed/FPS 
 This selects the Number of Frames Pers Second(FPS). Below the slider it will show the actual FPS. IF there are to many leds on a line that the output takes to long it will slow down the system. Same if there are to many layers to calculate it can slow down the system. Please note to press **REFRESH** to get the newest information. It can be automated by Audio data. Audio data will allways add to the value you have set.
 
-#Configname Field
+# Configname Field
 Here you can see the name of the Current configuration that is running. And you can also set the name by editing it and then saving the config to a Save Slot.
 
 # LOAD/SAVE
