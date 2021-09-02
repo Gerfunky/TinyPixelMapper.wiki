@@ -8,6 +8,8 @@ Total = 324 LEDs
 
 # Default Configs
 [Prerelease Default Configs](https://raw.githubusercontent.com/wiki/Gerfunky/TinyPixelMapper/files/defconf/def-PR-placonf-juction.8.20.zip)
+
+
 [Prerelease Default Configs with clock on every Effect](https://raw.githubusercontent.com/wiki/Gerfunky/TinyPixelMapper/files/defconf/def-placonf-juction-Choppers-Clocks.zip)
 
 
