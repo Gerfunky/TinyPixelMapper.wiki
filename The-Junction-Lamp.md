@@ -6,6 +6,10 @@ Start is in the center.
 1-8-12-16-24-32-40-48-60-84
 Total = 324 LEDs
 
+# Default Configs
+[Prerelease Default Configs](https://raw.githubusercontent.com/wiki/Gerfunky/TinyPixelMapper/files/defconf/def-PR-placonf-juction.8.20.zip)
+
+
 # Size
 Diameter : 22.5cm
 Height : 6.5cm
