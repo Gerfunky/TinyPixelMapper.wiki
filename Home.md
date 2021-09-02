@@ -3,7 +3,7 @@ have a look what it can do: [Demo Video](https://www.youtube.com/watch?v=r7bt4Rk
 
 This wiki will be updated even more soon.
 
-We added ab enail address for the Crouwdunfing  information updates. Send a mail to iwantone@tinipixelmapper.com and we will inform you before the Crowdfunding starts.
+We added ab email address for the Crouwdunfing information updates. Send a mail to iwantone@tinipixelmapper.com and we will inform you before the Crowdfunding starts.
 
 
 ## Changes
