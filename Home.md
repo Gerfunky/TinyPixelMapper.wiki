@@ -5,7 +5,7 @@ This wiki will be updated even more soon.
 
 We added ab email address for the Crouwdunfing information updates. Send a mail to iwantone@tinipixelmapper.com and we will inform you before the Crowdfunding starts.
 
-We added some [Scripts](https://github.com/Gerfunky/TinyPixelMapper/tree/master/extras/Scripts) to help upload and download configs over the command line, requires curl. 
+We added some [Scripts](https://github.com/Gerfunky/TinyPixelMapper/tree/master/extras/Scripts) to help upload and download configs over the command line in Windows, requires curl.  
 
 
 ## Changes
