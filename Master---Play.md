@@ -14,7 +14,8 @@ When loading a config dont forget to Refresh on the TABs in the system or you wo
 <img src="https://raw.githubusercontent.com/wiki/Gerfunky/TinyPixelMapper/img_v1.0/Main/Main-address.jpg" width="200"> 
 
 Enter the IP address of the TinyPixelMapper you want to connect to  followed by :8000   (172.16.222.21:8000)
-This an frezze the Program for some time since it need to change the Taget on a lot of objects.
+This can frezze the Program for some time since it need to change the Taget on a lot of objects.
+After you enter a new setting it will be stored so that it loads it correctly the next time.
 
 
 
