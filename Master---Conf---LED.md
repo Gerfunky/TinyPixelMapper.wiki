@@ -1,8 +1,8 @@
-[[img2/03-Master-Config-Led.jpg]]
-
+[[img_v1.0/config/LED.jpg]]
 ***
 
 Any changes on this page require a **SAVE** and **REBOOT** for them to take effect.
+
 
 # Data Mode
 
@@ -52,4 +52,27 @@ If you enterd the NR Leds for the line before it will calculate the New start le
 
 ## NR of Leds (Line Mode)
 Select how many leds are connected to each line.
+
+
+# Lamp Config Button
+<img src="https://raw.githubusercontent.com/wiki/Gerfunky/TinyPixelMapper/img_v1.0/config/Lamp.jpg" width="100%"> 
+
+Here you can setup and Save a Lamp Config. If a Pattern is saved with Auto Calculating Paletes Compression Its possible to make the Pattern automatically adjust to different Strip Lengths. Since the Different TPM Lamps have a different length for the last Layer. So its not nessesery to create a Save version for every Lamp type.  Just setup/select the Lamp here. 
+
+## Auto Calculate Start LED
+The Top Row of every Block is a button. If you know your strip lenghts just enter the Numbers of Leds. Then enter the Correct Start Led for the First Strip and then press the Auto calc button for each of the following Strip.
+
+## Update DropDown
+This request a list of all Lamp Configs from the unit and then updates the Dropdown. (Max 16 config, 0-15)
+
+## Dropdown 
+Select you Lamp to configure the Srtip Lengths.
+
+## Config NR - Name - Save 2 Disk 
+Enter The config Number You want to use, Enter A name for your Lamp and Hit save 2 Disk to create a new or update an entry.
+
+Dont forget to update the dropdown after creating/renaming a config.
+
+When you hit Save 2 Disk you also make this your default Lamp on boot.
+
 
