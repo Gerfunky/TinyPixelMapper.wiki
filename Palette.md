@@ -1,4 +1,5 @@
-[[img2/06-Palettes.jpg]]
+[[img_v1.0/pallets.jpg]]
+
 
 Here you can configure the Palletes or load a preconfigured one.
 
