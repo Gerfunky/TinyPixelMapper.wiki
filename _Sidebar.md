@@ -13,7 +13,7 @@
     * [Leds](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---LED) 
     * [Artnet](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---Artnet) 
     * [MQTT](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---MQTT) 
-* [Forms](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Forms) 
+* [Strips](https://github.com/Gerfunky/TinyPixelMapper/wiki/Strips) 
   * [General](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---General)
   * [Pallete](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Palette) 
   * [FFT](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---FFT) 
