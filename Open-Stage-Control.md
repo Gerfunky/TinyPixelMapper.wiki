@@ -8,5 +8,8 @@ After Startup make sure to configure the **OSC-PORT 9000**
 Press **SAVE** and then **START**
 Select the [*.json](https://github.com/Gerfunky/TinyPixelMapper/blob/master/extras/OSC/)
 
+<img src="https://raw.githubusercontent.com/wiki/Gerfunky/TinyPixelMapper/img_v1.0/OpenStageControlSettings.jpg" width="100%"> 
+
+
 [Goto Master-Play and configure the TPM address](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Play)
 
