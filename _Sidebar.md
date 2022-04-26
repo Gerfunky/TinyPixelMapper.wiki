@@ -8,7 +8,7 @@
 * [Open Stage Control](https://github.com/Gerfunky/TinyPixelMapper/wiki/Open-Stage-Control)
 * MASTER
   * [Play](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Play) 
-  * [Wifi](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---Wifi) 
+  * [Network](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Config---Network) 
   * [Leds](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---LED) 
   * [Artnet](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---Artnet) 
   * [MQTT](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---MQTT) 
