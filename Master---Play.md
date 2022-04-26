@@ -4,12 +4,6 @@
 The system dos not send out data without requesting it.
 When you load a config or press Connect/Refresh on the Main Page it will by default send you all Settings. Watch the LED when it goes green the sending is done. We send the data between led output so that the leds dont freeze. Almost All Refesh buttons are Invisible in Auto Refresh mode.
 
-## Manual Refresh
-You can switch back to Manual refresh. In the Settings Tab in the Load/Save Panel.
-To get the newest information when manually refreshing (Top Right next to the Led) on any page you need to press the **REFRESH** Button! 
-When loading a config dont forget to Refresh on the TABs in the system or you wont see the new data and work with old settings!
-
-
 # TMP ADDRESS: PORT(800)
 <img src="https://raw.githubusercontent.com/wiki/Gerfunky/TinyPixelMapper/img_v1.0/Main/Main-address.jpg" width="200"> 
 
@@ -17,6 +11,17 @@ Enter the IP address of the TinyPixelMapper you want to connect to  followed by 
 This can frezze the Program for some time since it need to change the Taget on a lot of objects.
 After you enter a new setting it will be stored so that it loads it correctly the next time.
 
+# Led
+The Led Flashes Redish while the TPM is sending. Once It goes green the TPM is finished.
+
+# Connect/Refresh
+This by Default Loads all settings from the TPM. Wait for the Led to go Green before changing Stuff. 
+
+## Manual Refresh
+You can switch back to Manual refresh. In the Settings Tab in the Load/Save Panel. ( [Manual Refresh toggle](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Play#manual-refresh-toggle) )
+
+To get the newest information when manually refreshing (Top Right next to the Led) on any page you need to press the **REFRESH** Button! 
+When loading a config dont forget to Refresh on the TABs in the system or you wont see the new data and work with old settings!
 
 
 # Layers
