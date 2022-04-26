@@ -1,4 +1,4 @@
-[[img2/05-Master-Config-MQTT.jpg]]
+[[img_v1.0/config/mqtt.jpg]]
 If enabled the TPM will connect to the MQTT server. 
 and subscribe to MMQT Topics. For example a [Home Assistant](https://www.home-assistant.io/hassio/)
  
