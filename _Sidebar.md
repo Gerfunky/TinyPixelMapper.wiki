@@ -8,10 +8,11 @@
 * [Open Stage Control](https://github.com/Gerfunky/TinyPixelMapper/wiki/Open-Stage-Control)
 * MASTER
   * [Play](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Play) 
-  * [Network](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Config---Network) 
-  * [Leds](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---LED) 
-  * [Artnet](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---Artnet) 
-  * [MQTT](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---MQTT) 
+  * Config
+    * [Network](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Config---Network) 
+    * [Leds](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---LED) 
+    * [Artnet](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---Artnet) 
+    * [MQTT](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Conf---MQTT) 
 * [Forms](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Forms) 
   * [General](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---General)
   * [Pallete](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Palette) 
