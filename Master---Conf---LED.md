@@ -53,6 +53,12 @@ If you enterd the NR Leds for the line before it will calculate the New start le
 ## NR of Leds (Line Mode)
 Select how many leds are connected to each line.
 
+## BRI/FPS POTS OVERRIDE CONFIG Toggle
+When this is enabled dont load FPS and Master from the config File allways use the Variable Resistors.
+
+## BRI/FPS POT DISABLE toggle
+When this is enabled we wont read the HW Variable resistors on the Unit.
+
 
 # Lamp Config Button
 <img src="https://raw.githubusercontent.com/wiki/Gerfunky/TinyPixelMapper/img_v1.0/config/Lamp.jpg" width="100%"> 
