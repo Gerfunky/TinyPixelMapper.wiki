@@ -22,8 +22,8 @@
   * [FX01](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---FX01) 
     * [Dots](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---FX01---Dots) 
     * [Glitter](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---FX01---Glitter) 
-  * [Palette](https://github.com/Gerfunky/TinyPixelMapper/wiki/Palette) 
-  * [Audio](https://github.com/Gerfunky/TinyPixelMapper/wiki/Audio) 
+* [Palette](https://github.com/Gerfunky/TinyPixelMapper/wiki/Palette) 
+* [Audio](https://github.com/Gerfunky/TinyPixelMapper/wiki/Audio) 
     * [Color Result](https://github.com/Gerfunky/TinyPixelMapper/wiki/Audio--Color---Result) 
     * [FX BINS](https://github.com/Gerfunky/TinyPixelMapper/wiki/Audio--FX---BINS) 
 
