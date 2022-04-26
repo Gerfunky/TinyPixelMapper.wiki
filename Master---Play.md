@@ -85,10 +85,10 @@ To enable the Sequencer select enable for your desired confgurations, Set the Ti
 
 Here you can clear/delete unwanted configs. You can also see the used and left over space on the SPIFFS/SD  and the Free HEAP/Memory
 
-## Manual Refresh Button
+## Manual Refresh Toggle
 If enabled You need to manualy Refresh the Pages. If disabled When Loading a config it sends all settings. During Sending the Led Flickers Redish. When the Led Turn Green the Send is over.
 
-## ConfLoad overrides LampConfig Button
+## ConfLoad overrides LampConfig Toggle
 When a pattern is saved the Whole led Setup is saved Along with it. When this button is enabled it will override the Lamp Config Set in Led Configuration and use the Values from the SaveFile insted.
 
 
