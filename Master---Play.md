@@ -2,7 +2,7 @@
 
 # Very Important
 The system dos not send out data without requesting it.
-When you load a config It will by default send you all Settings. Watch the LED when it goes green the sending is done. We send the data between led output so that the leds dont freeze. Almost All Refesh buttons are Invisible in Auto Refresh mode.
+When you load a config or press Connect/Refresh on the Main Page it will by default send you all Settings. Watch the LED when it goes green the sending is done. We send the data between led output so that the leds dont freeze. Almost All Refesh buttons are Invisible in Auto Refresh mode.
 
 ## Manual Refresh
 You can switch back to Manual refresh. In the Settings Tab in the Load/Save Panel.
