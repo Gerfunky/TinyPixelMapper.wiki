@@ -10,7 +10,7 @@ enter the command below:
 `%userprofile%\documents\Arduino\hardware\espressif\esp32\tools\espota.exe -i IP-OF-ESP32 -p 8266 --auth= -f PATH-TO-BIN/NAME-of-BIN.bin`
 
 
-## HTTP update **** NOT WORKING ON ESP32!  @ the moment use command line!***
+## HTTP update 
 Another way is to upload the binary directly to a unit if the http server is enabled. Goto http://IP-ADDRESS/update select the binary and upload it.
 
 
