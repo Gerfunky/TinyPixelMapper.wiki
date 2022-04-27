@@ -1,13 +1,21 @@
-[[img2/13-Forms-ADV-FFT.jpg]]
+[[img_v1.0/Strips/fft.jpg]]
 
-Every frame we Recive a Color result from the FFT and put it into a buffer. at position 0 in the buffer we have the newest color result. 
+Every frame we Recive a Color result from the Audio engine and put it into a buffer. At position 0 in the buffer we have the newest color result. 
 
-So on a From we basically see the FFT data history starting with the newest information on the first led.
+So on a Strip we basically see the Audio data history starting with the newest information on the first led.
 
-## Extend
+# Extend
 If we extend by 1. Each color in the history will fill 2 leds.
 
-## Offset 
-move the first led back in time :) We basically shift the first led down the FFT history. Can be used for allignement of output.
+# Offset 
+move the first led back in time :) We basically shift the first led down the Audio history. Can be used for allignement of output.
 
-**Pulse,Mirror,Reversed,Mix,Trigger, Level, Run** goto [General](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---General)
+# FFT Color 
+Here we can choose if we only want to show certain colors of the Audio History.
+
+
+
+***
+
+
+**Pulse,Mirror,Reversed,Mix,Trigger, Level, Run** goto [Strips](https://github.com/Gerfunky/TinyPixelMapper/wiki/Strips)
