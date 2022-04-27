@@ -10,7 +10,7 @@ We added some [Scripts](https://github.com/Gerfunky/TinyPixelMapper/tree/master/
 
 ## Changes
 
-04.2022 Started Updating the Info for the Release 1.0 for the ESP32.
+04.2022 Updated the Info for the Release 1.0 for the ESP32. Only missing Hardware update in the Wiki.
 
 03.2020  Updated the Wiki to the new Open Stage Control interface.
 
