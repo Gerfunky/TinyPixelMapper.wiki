@@ -31,4 +31,4 @@
 * [Updating](https://github.com/Gerfunky/TinyPixelMapper/wiki/Updating)
 * [HTML settings editor](https://github.com/Gerfunky/TinyPixelMapper/wiki/HTML-Settings-Editor) 
 
-* [TouchOSC- OLD Interface](https://github.com/Gerfunky/TinyPixelMapper/wiki/TouchOSC)
+
