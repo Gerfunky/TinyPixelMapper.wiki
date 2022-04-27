@@ -1,28 +1,31 @@
 [[img_v1.0/config/LED.jpg]]
-***
 
 Any changes on this page require a **SAVE** and **REBOOT** for them to take effect.
 
 
 # Data Mode
 
-## Led Mode **MIRROR**
-In Mirror mode all lines start at led 0 and output the same pattern.
-
-### Mirror Mode NR Leds 
-Limit this to the longest line you have connected to one of the outputs. Since if you set this to max we will allway output that amout of LEDS and slow leds (WS2812) will limit the FPS allot. For WS2812 dont go over 680 LEDS. 
+## Max Nr Leds
+Set this to the total amount of LEDs you have connected.  In Line mode a Sum of all Lines. In Mirror Mode the amount of leds connected to one output.
+Since if you set this to max we will allway output that amout of LEDS and slow leds (WS2812) will limit the FPS allot. For WS2812 dont go over 680 LEDS on one line. 
 For APA102 you can connect more leds, depending on the **APA102 DATARATE** 
 
-  
+This also defines the Audio Data (FFT) history length. 
+
+The Hardcoded Max is set to 6*170 = 1020. It is possible to go higher but each additional led would use up an aditional 32Bytes of memory and slow down the processing. If requested over Gitthub issues we will release a aditional binary with a Higher MAX_NUM_LEDS set. 
+
+
+## Led Mode **MIRROR**
+In Mirror mode all lines start at led 0 and output the same pattern.
 
 ## Led Mode **LINE**
 In Line mode they are in a Line one after the other. So that each output can do its own thing. 
 So you need to set the Nr of leds for each data Line Correctly 
-the correct starled for that output. ( MAX 2720 SUM of all Lines).
+the correct starled for that output. ( MAX 1020 SUM of all Lines, see Max Nr Leds above).
 You can press the **Calc Start Led** button to help you select the correct start Position for that line. 
 
 ## LED Types
-More Led types will be added since FastLed supports a lot more.
+More Led types will be added if requested since FastLed supports a lot more.
 
 |ModeNr| Mode | led_type | Data Lines |
 |-----|------|----------|------|

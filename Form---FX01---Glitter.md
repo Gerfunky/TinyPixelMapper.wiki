@@ -1,10 +1,10 @@
-[[img2/17-Forms-ADV-fx01-glitter.jpg]]
+[[img_v1.0/Strips/FX1Glitter.jpg]]
 
 ## Glitter %
 How likeley to glitter
 
 ## % from DATABIN 
-Old setting will be changed to dropdown like Trigger Bin
+Select The FFT bin to override the Glitter%
 
 ## Palette
 What Colors to use. 
@@ -12,4 +12,4 @@ What Colors to use.
 
 
 
-**Level** goto [Advanced](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Advanced)
+**Level** goto [Strips](https://github.com/Gerfunky/TinyPixelMapper/wiki/Strips)
