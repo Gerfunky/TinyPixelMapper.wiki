@@ -13,12 +13,12 @@ Tells the TPM to send the FFT results to you ever **VIZ FPS** dont put this up t
 Request an Info update
 
 # How It works, The Trigger effect
-Each BIN 0 to 7 has a Value from the MSGEQ7 **if** the **Value** is **over** the **Trigger** . Calculate **Result = VALUE - Trigger**
+Each BIN 0 to 7 has a Value from the MSGEQ7 **if** the **Value** is **over** the **Trigger** . Calculate **Result = (VALUE - Trigger) * (Multiply RGB by)**
 
 Then we can move the Result into a Color and FX BINs.
 
-# Auto FFT
-You can let the Trigger be automatically adjusted if you **enable Auto Trigger** for a Bin.
+# Auto Trigger
+You can let the Trigger be automatically adjusted for a Bin.
 
 ## Auto FFT MIN
 What is the minimum value the Auto FFT whould be moved to.
