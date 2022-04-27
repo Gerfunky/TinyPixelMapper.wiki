@@ -13,7 +13,7 @@ With auto Compression it will calculate the compression for you based on the Num
 You can choose how much or How many Palletes should be seen on the Strip.
 
 ### Calculating the correct compression Manually
-If i have a form that has 100 LEDS and i want to show the entire Palette on those 100 LEDS we calculate as follows **4096/100 = 41** 
+If i have a Strip that has 100 LEDS and i want to show the entire Palette on those 100 LEDS we calculate as follows **4096/100 = 41** 
 
 Good numbers so that the Main 16 colors are hit correctly are 2,4,8,16,32,...... Basically the Binary number system.
 
