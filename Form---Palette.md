@@ -1,7 +1,7 @@
 [[img_v1.0/Strips/pal.jpg]]
 
 **A pallete has 4096 index points/Colors (0 to 4095)**
-Each Form has an Index of where it is in the Palette.
+Each Strip has an Index of where it is in the Palette.
 
 You have 7 [Custom Paletts](https://github.com/Gerfunky/TinyPixelMapper/wiki/Palette) that you can configure yourself.  
 
