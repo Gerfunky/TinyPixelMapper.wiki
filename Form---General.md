@@ -1,16 +1,18 @@
-Here are all the Settings that can be found on multiple FX.
+Here are all the Settings that can be found on multiple Layers.
 
 
-# RUN
-This switches the FX on for the form in a specific layer. Make shure the layer is selected in the Layer Order the Master Play Page.
+[[img_v1.0/Strips/general.jpg]]
+
+# RUN / ON
+This switches the FX on for the Strip in a specific layer. Make shure the layer is selected in the Layer Order the Master Play Page.
 
 # Mix Settings
-[[img2/20-adv-gen1.jpg]]
+
 ## Pulse
 All Leds do the same as thing the first led in the Line.
 
 ## Mirror
-Mirror the form 
+Mirror the Strip 
 
 ## Reverse
 Reverse Direction
@@ -51,17 +53,28 @@ Select howto Mix this form into the previus layers.
 
 
 ## Trigger Bin
-What FFT FX bin to trigger from. If the Bin returns anything higher than 0 it will enable the output.  The Form must have RUN selected but will only display if the BIN triggers.
+What FFT FX bin to trigger from. If the Bin returns anything higher than 0 it will enable the output.  The Strip must have RUN selected but will only display if the BIN triggers.
 
 ***
 # Master Level
-The Big Slider on the left labeld MASTER LVL. goes over all Forms in that Layer. 
+
+<img src="https://raw.githubusercontent.com/wiki/Gerfunky/TinyPixelMapper/img_v1.0/Strips/stripMaster.jpg" width="100"> 
+
+The Big Slider on the left labeld MASTER LVL. Scales down the Output of all Strips in the Layer.
 
 # Level
-[[img2/21-adv-lvl.jpg]]
-How much to mix into the output
+[[img_v1.0/Strips/level.jpg]]
+How much to mix into the output, scaled by Master level for that layer.
+
 
 ## Level DropDown
-What FFT FX bin to use for the level
-
+You can also override the value with an FFT BIN(dropdown), The BIN result will be used as the level.
 This will **DISABLE** the **LEVEL** Slider.
+
+# Reset Index
+<img src="https://raw.githubusercontent.com/wiki/Gerfunky/TinyPixelMapper/img_v1.0/Strips/ResetIndex.jpg" width="100"> 
+
+Some FX such as Paletes or Rotate use Indexes to know where they are in the animation. If you change values that are used for the calculations you need to reset the index back to the initial Values to make shure that it will look the way you want to on next load. 
+
+**This Button effects All Layers and not just the one you are editing.**
+
