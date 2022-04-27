@@ -1,10 +1,13 @@
-[[img2/17-Forms-ADV-fx01-dot.jpg]]
+[[img_v1.0/Strips/FX1Dots.jpg]]
 
 This is a BPM effect so it calculates the position based on Beats Per Minute and not FPS. So changing the FPS will not make this go faster or slower.
 having a to fast BPM or slow FPS will make it jump and skip pixels.
 
 ## BPM
-How many times should the Dot return to Position Led 0 of the Form in a Minute.
+How many times should the Dot return to Position Led 0 of the Strip in a Minute.
+
+## Nr of Dots
+How many dots should be running. The BPM set is for the first dot, each additional dot will be 1 BMP higher.
 
 ## Dot Type
 * Sine Goto the end of the form and back
