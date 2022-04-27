@@ -29,6 +29,43 @@ Whats the Max the Auto FFT should me moved to.
 # Multyply RGB by
 This Multiplies the Result of the RGB Bins by this setting before creating the Color.
 
-[Color Result](https://github.com/Gerfunky/TinyPixelMapper/wiki/Audio--Color---Result) 
+
+# Color Result
+Here you can See the Color Result as the LED output. 
+And you can choose to Put the Result of the a Bin into the Color result for the Frame for the FFT Layers.
+
+## FFT-Bri
+Add the FFT bin to the Master Brightness
+
+## FFT-FPS
+Add the FFT Bin to the Master FPS
+
+***
+
+<img src="https://raw.githubusercontent.com/wiki/Gerfunky/TinyPixelMapper/img_v1.0/Audio-FFTBins.jpg" width="300"> 
+
+# FFT Bins
+FFT bins can be used as inputs for level or to toggle a RUN effect on.
+There a 5 Types of Bins. based on how they calculate there results.
+
+Depending on the Bin type it also uses 2 Addidtional Parameters StarVal and Trigger.
+
+
+## Sum Bin
+Just count all the selected bins together to a SUM.
+
+## Trigger up Bin
+IF (SUM > TRIGGER) retrun SUM else return 0
+
+## Trigger Down Bin
+IF (SUM > TRIGGER) retrun (255-SUM) else return 255
+
+## StartVal Up Bin
+IF (SUM > TRIGGER) retrun (StarVal + SUM) else return StartVal
+
+## StartVal Down Bin
+IF (SUM > TRIGGER) retrun (StarVal - SUM) else return StartVal
+
+
 
 
