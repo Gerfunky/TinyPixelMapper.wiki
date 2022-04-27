@@ -47,6 +47,7 @@ Select howto Mix this form into the previus layers.
   * XOR
   * AND 
   * Replace (do not mix just Replace, good for checking)
+  * Ignore (Dont Mix this layer onto the Output. Wastes CPU cycles since we are still calculating but good for checking the difference if its on or off)
 
 
 ## Trigger Bin
