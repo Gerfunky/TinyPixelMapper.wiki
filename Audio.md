@@ -1,8 +1,10 @@
-[[img_v1.0/Audio-Main.jpg]]
+[[img_v1.0/fftani.gif]]
 
-The MSGEQ7  gives us 7 Fequency Bins from 16000 HZ to 63 HZ
-And how many times it saw that fequency since the last frame.
+AS an Audio input we can use the Mic or the Audio Jack. Both Signals pass trough the "GAIN" variable Resistor next to the Audio Jack and then to the MSGEQ7 Chip that gives us 7 Fequency Bins from 16000 HZ to 63 HZ. The Chip Count the number of times it Saw that Frequency. [(Datasheet)](https://www.sparkfun.com/datasheets/Components/General/MSGEQ7.pdf) 
 
+<img src="https://raw.githubusercontent.com/wiki/Gerfunky/TinyPixelMapper/img_v1.0/msgeq7-FQ-response.jpg" width="400"> 
+
+(Screenshot from Datasheet)
 
 ## **Auto-Viz** 
 <img src="https://raw.githubusercontent.com/wiki/Gerfunky/TinyPixelMapper/img_v1.0/audio-viz.jpg" width="200"> 
