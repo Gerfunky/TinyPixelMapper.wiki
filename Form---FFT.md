@@ -4,10 +4,10 @@ Every frame we Recive a Color result from the Audio engine and put it into a buf
 
 So on a Strip we basically see the Audio data history starting with the newest information on the first led.
 
-# Extend
+# FFT Extend
 If we extend by 1. Each color in the history will fill 2 leds.
 
-# Offset 
+# FFT Offset 
 move the first led back in time :) We basically shift the first led down the Audio history. Can be used for allignement of output.
 
 # FFT Color 
