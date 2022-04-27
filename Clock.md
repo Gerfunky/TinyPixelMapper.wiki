@@ -4,7 +4,7 @@
 For the Clock to work correctly you need to either Configure the Time manually after each reboot or you need to setup NTP in the [Network](https://github.com/Gerfunky/TinyPixelMapper/wiki/Master---Config---Network#ntp-fqdn) Section.
 
 # Clock Pal Speed + Pal Compression
-See [Palettes ](https://github.com/Gerfunky/TinyPixelMapper/wiki/Palette)
+See [Strips / Palettes ](https://github.com/Gerfunky/TinyPixelMapper/wiki/Form---Palette)
 
 # Clock Offset
 Is either used as a Pallete offset or FFT offset depending on the Color selected.
